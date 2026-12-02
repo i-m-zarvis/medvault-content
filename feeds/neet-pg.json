@@ -1,6 +1,6 @@
 {
   "category": "neet-pg",
-  "updatedAt": "2026-12-01T12:42:42Z",
+  "updatedAt": "2026-12-02T11:26:37Z",
   "items": [
     {
       "id": "ea3e40d9a5bc1067895a69bf",
@@ -14,7 +14,7 @@
       "tier": "educational",
       "category": "neet-pg",
       "publishedAt": null,
-      "collectedAt": "2026-12-01T12:42:42Z",
+      "collectedAt": "2026-12-02T11:26:37Z",
       "tags": [
         "NEET PG",
         "INI-CET",
@@ -27,7 +27,7 @@
     {
       "id": "f5429234aad597901f0b2e5c",
       "title": "06/11/2026 - Publication of Updated Seat Matrix for Postgraduate (PG) Broad Speciality Courses for the Academic Year 2026–27",
-      "description": "8 06/11/2026 - Publication of Updated Seat Matrix for Postgraduate (PG) Broad Speciality Courses for the Academic Year 2026–27 New 📄 PDF 06 Nov 2026",
+      "description": "9 06/11/2026 - Publication of Updated Seat Matrix for Postgraduate (PG) Broad Speciality Courses for the Academic Year 2026–27 New 📄 PDF 06 Nov 2026",
       "url": "https://nmc.org.in/whats-new/download/1884",
       "imageUrl": null,
       "sourceId": "nmc-notices",
@@ -36,7 +36,7 @@
       "tier": "official",
       "category": "neet-pg",
       "publishedAt": "2026-11-06T00:00:00Z",
-      "collectedAt": "2026-12-01T12:42:42Z",
+      "collectedAt": "2026-12-02T11:26:37Z",
       "tags": [],
       "externalId": "https://nmc.org.in/whats-new/download/1884"
     }
